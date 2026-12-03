@@ -44,7 +44,7 @@ services:
 
   postgres:
     restart: unless-stopped
-    image: postgres:19rc1
+    image: postgres:19
     command:
       - "postgres"
       - "-c"
